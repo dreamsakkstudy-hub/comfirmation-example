@@ -1,0 +1,79 @@
+﻿<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KUMED Congratulations</title>
+    <meta
+      name="description"
+      content="หน้าเว็บแสดงความยินดีและยืนยันสิทธิ์สำหรับ KUMED"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="KUMED">
+      <a class="brand" href="#" aria-label="คณะแพทยศาสตร์ มหาวิทยาลัยเกษตรศาสตร์">
+        <img src="assets/kumed-logo.png" alt="KU คณะแพทยศาสตร์" />
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-pattern" aria-hidden="true"></div>
+        <div class="confetti-layer" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">คณะแพทยศาสตร์ มหาวิทยาลัยเกษตรศาสตร์</p>
+          <h1 id="hero-title">
+            <span>Congratulations</span>
+            ยินดีต้อนรับเข้าสู่
+            <strong>KUMED</strong>
+          </h1>
+          <p class="hero-copy">
+            ขอแสดงความยินดีกับนิสิตแพทย์ใหม่ ก้าวแรกสู่เส้นทางเวชศาสตร์
+            นวัตกรรมสุขภาพ และการเรียนรู้เพื่อสังคม
+          </p>
+
+          <div class="confirm-area" aria-live="polite">
+            <span class="status-chip" id="confirmStatus">
+              พร้อมสำหรับการยืนยันสิทธิ์
+            </span>
+            <button class="confirm-button" id="confirmButton" type="button">
+              <span class="confirm-icon" aria-hidden="true"></span>
+              <span class="confirm-text">ยืนยันสิทธิ์</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-section" aria-labelledby="video-title">
+        <div class="section-heading">
+          <p>ขั้นตอนถัดไป</p>
+          <h2 id="video-title">วิดีโอแนะนำสำหรับนิสิตแพทย์</h2>
+        </div>
+
+        <div class="video-player" id="videoPlayer">
+          <button class="video-placeholder" id="videoButton" type="button">
+            <span class="play-icon" aria-hidden="true"></span>
+            <span>เล่นวิดีโอ</span>
+          </button>
+          <video class="local-video" id="localVideo" controls playsinline muted preload="metadata">
+            <source
+              src="video.mp4"
+              type="video/mp4"
+            />
+            เบราว์เซอร์นี้ไม่รองรับการเล่นวิดีโอ
+          </video>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>KUMED</span>
+      <span>Kasetsart University Faculty of Medicine</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
